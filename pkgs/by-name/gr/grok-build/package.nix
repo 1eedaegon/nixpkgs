@@ -10,7 +10,7 @@
   grok-build,
 }:
 let
-  version = "1.0.97";
+  version = "1.0.98";
 
   throwSystem = throw "Unsupported system: ${stdenvNoCC.hostPlatform.system}";
 
@@ -27,10 +27,10 @@ let
       url = "https://x.ai/cli/grok-${version}-${upstreamPlatform}";
       hash =
         {
-          x86_64-linux = "sha256-Naae89TUgOXEyuGZ/gfDnqqWEM96a1In13oi9KK1AnA=";
-          aarch64-linux = "sha256-AYWvx2qOAmu7iGugMUWOIgU6g24ikgsBuoGocAXhJt0=";
-          x86_64-darwin = "sha256-2n3l5/HxxrrOCx8fdblfiJ69jEBpod/xynuG11XGois=";
-          aarch64-darwin = "sha256-C0I3H7gNtjsxCpDP703c2rlg3Kqujuan0j59GOGQ7NE=";
+          x86_64-linux = "sha256-YOmumvvg8G7RVId1k6MaJkYLa8YTdOurHsEAkmHFsKo=";
+          aarch64-linux = "sha256-O4x0ohMSRXMHOHZeKhVpn1lPBn50z9QSE1IGLNSRWiA=";
+          x86_64-darwin = "sha256-7O9C7wABI7U2DDSKya4dtyiCdWGA8Mn72rHppVoWl30=";
+          aarch64-darwin = "sha256-JPIoCreNZ5sM7gnTcUhFykZgNPio7JWwYfM7oSt8M1E=";
         }
         .${system};
     }
